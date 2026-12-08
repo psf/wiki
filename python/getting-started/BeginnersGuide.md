@@ -52,6 +52,8 @@ Here are some sites that focus on beginners and offer in-browser coding:
 
 [Outdated, Python 2! \* [Codecademy](https://www.codecademy.com/learn/learn-python) ]
 
+- [CodeShack](https://codeshack.io/learn/python/) interactive Python course with exercises and quizzes, running in the browser with no account (free)
+
 - [Coding Bootcamps](https://www.coding-bootcamps.com) (non-free)
 
 - [DataCamp](https://www.datacamp.com) (non-free)
