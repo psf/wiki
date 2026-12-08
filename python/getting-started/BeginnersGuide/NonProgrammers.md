@@ -50,6 +50,8 @@ These sites give you instant feedback on programming problems that you can solve
 
 - [Code the blocks](https://codetheblocks.com) combines Python programming with a 3D environment where you \"place blocks\" and construct structures. It also comes with Python tutorials that teach you how to create progressively elaborate 3D structures.
 
+- [CodeShack](https://codeshack.io/learn/python/) is a beginner Python course that runs in the browser with nothing to install and no account. Lessons pair examples you can edit and run with an exercise that checks your output and a short quiz.
+
 - [Codevisionz Python](https://codevisionz.com/learn-python-programming/) 10+ hrs of Python learning material - Learn common programming concepts through code examples, quizzes, and challenges
 
 - [Computer Science Circles](http://cscircles.cemc.uwaterloo.ca/) has 30 lessons, 100 exercises, and a message system where you can ask for help. Teachers can use it with their students. It is also available in Dutch, French, German, and Lithuanian.
