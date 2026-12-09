@@ -63,37 +63,19 @@ These frameworks also provide most, if not all of the technology stack. However,
 |---|---|---|---|
 | [CubicWeb](http://www.cubicweb.org/)                                  | 4.10.0         | 2025-04-09         | a semantic web application framework featuring a query language, a selection+view mechanism, multiple databases, security, workflows, reusable components, etc.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | [Dash](https://plotly.com/dash/)                                     | 3.0.4          | 2025-04-24         | Dash is the most downloaded, trusted framework for building ML & data science web apps.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| [Django-hotsauce](https://github.com/JackBortoneLab/django-hotsauce) | 1.4            | 2021-11-02         | Scalable and heterogeneous web toolkit sitting on top of Django and others. Django-hotsauce is a pragmatic fork of Django 1.x API to develop scalable and extensible WSGI applications in Python 3.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | [Grok](https://pypi.python.org/pypi/grok/)                           | 6.0            | 2025-04-17         | built on the existing Zope 3 libraries, but aims to provide an easier learning curve and a more agile development experience. It does this by placing an emphasis on convention over configuration and DRY (Don\'t Repeat Yourself).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | [Jam.py](https://github.com/jam-py-v5/jam-py/)                       | 7.0.53         | 2025-04-08         | Jam.py primary goal is to allow development of database-driven business web applications easily and quickly, based on DRY (another \"Don\'t Repeat Yourself\") principle, with emphasis on CRUD. Jam.py has no configuration files, requires no installation other than pip or unzip, can be run as a portable App.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| [Pylons](https://github.com/Pylons/pylons)                           | 1.0.3          | 2018-01-12         | a lightweight Web framework emphasizing flexibility and rapid development. It combines the very best ideas from the worlds of Ruby, Python and Perl, providing a structured but extremely flexible Python Web framework. It was also one of the first projects to leverage the emerging WSGI standard, which allows extensive re-use and flexibility but only if you need it. Out of the box, Pylons aims to make Web development fast, flexible and easy. Pylons is built on top of Paste (see below). NOTE: Pylons the web framework is in maintenance-only status after merging with [Pyramid](https://trypyramid.com/) to form the [Pylons Project](https://pylonsproject.org) to develop web technologies using Python.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | [Reahl](https://www.reahl.org/web)                                   | 7.0.3          | 2024-03-07         | With Reahl, programming is done purely in Python, using concepts familiar from GUI programming - like reusable Widgets and Events.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | [Simian](https://simiansuite.com)                                    | 3.1.0          | 2024-09-11         | Simian is a full-stack development framework combined with a deployment portal. [Simian Gui](https://simiansuite.com/simian-gui/) offers oo frontend definition in pure Python, eliminating the need for JS, CSS, or HTML. With [Simian Builder](https://www.youtube.com/watch?v=Zwt4yFHmGzU), design of your frontend using a drag-and-drop graphical editor, is even simpler. Perfect for domain experts, Simian empowers you to create full web apps seamlessly. Simian Gui and Simian Builder are built on top of [Form.io](https://form.io/). When data lineage and reproducability of computational jobs are important, [Simian Wrapper](https://simiansuite.com/simian-wrapper/) is instrumental. Regarding deployment, [Simian Portal](https://simiansuite.com/simian-portal/) serves as the central hub for managing and deploying your Simian Web Apps to end-users, offering authentication and authorization functionalities. Additionally, Simian supports web apps implemented in Julia and MATLAB, alongside Python.                                                                                                                                                                           |
-| [Websauna](https://pypi.org/project/websauna/)                       | 1.0a13         | 2019-06-26         | A full stack Python framework for building consumer and business web applications. Websauna builds upon Pyramid, SQLAlchemy, and other mature open source components. Jupyter Notebook is directly integrated to Websauna. Analyzing website data and building interactive visualizations is within a reach of one click. Websauna needs Python 3.5.2 or newer.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | [wheezy.web](https://github.com/akornatskyy/wheezy.web)              | 3.2.0          | 2023-07-28         | A lightweight, [high performance](http://mindref.blogspot.com/2012/09/python-fastest-web-framework.html), high concurrency WSGI web framework with the key features to *build modern, efficient web*. Requires Python 2.4-2.7 or 3.2+. MVC architectural pattern ([push](http://en.wikipedia.org/wiki/Web_application_framework#Push-based_vs._pull-based)-based). Includes [routing](https://github.com/akornatskyy/wheezy.routing), [model update/validation](https://github.com/akornatskyy/wheezy.validation), [authentication/authorization](https://github.com/akornatskyy/wheezy.security), [content](https://wheezyhttp.readthedocs.io/en/latest/userguide.html#content-cache) [caching](https://github.com/akornatskyy/wheezy.caching) with [dependency](https://wheezycaching.readthedocs.io/en/latest/userguide.html#content-cache/userguide.html#cachedependency), xsrf/resubmission protection, AJAX+JSON, i18n (gettext), middlewares, and more. Template engine agnostic (integration with: jinja2, mako, tenjin and [wheezy template](https://github.com/akornatskyy/wheezy.template)) plus [html widgets](https://github.com/akornatskyy/wheezy.html). |
 | [Zope](https://pypi.org/project/Zope/)                               | 5.13           | 2025-03-13         | Being the grandaddy of Python web frameworks, Zope has grown into a family of frameworks over the years. Zope 1 was released in 1999. Zope 2 is both a web framework and a general purpose application server, today it is primarily used by [ContentManagementSystems](../archive/ContentManagementSystems). Zope 3 is both a standalone framework and a collection of related libraries, which are also included with newer releases of Zope 2. All of the Zope frameworks include the ZODB, an object database for Python.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | [Zope3](https://pypi.org/project/Zope)                               | 4.1.2          | 2019-09-19         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-
-- [Kiss.py](https://github.com/stanislavfeldman/kiss.py) (1.0.0 Released 2014-06-23) MVC web framework in Python with Gevent, Jinja2, Werkzeug.
 
 - [Lino](http://www.lino-framework.org) (25.4.5 Released 2025-04-30), a framework for creating customized enterprise-level Rich Internet Applications using [Sencha ExtJS](http://www.sencha.com/products/extjs) and [Django](https://www.djangoproject.com).
 
 - [Nagare](http://www.nagare.org) (0.6b2 Released 2021-07-21) - a new approach for the rapid development of web applications, thanks to advanced features like truely autonomous and reusable components, continuation, programmatic HTML/XML, automatic AJAX rendering and database ORM.
 
-- [Pylatte](https://pypi.python.org/pypi/Pylatte) (1.0 Released 2013-02-03) - Pylatte is Python3-based web framework. Pylatte is used pyl code to make web site. pyl code is compose to python and HTML. so pyl code seem like php code. easy to learn, easy to run.
-
-- [Tipfy](https://pypi.python.org/pypi/tipfy) (1.0b3 Released 2011-07-18) tipfy is a small but powerful framework made specifically for Google App Engine.
-
 - [Tornado](http://www.tornadoweb.org/) (6.4.2 Released 2024-11-22) is an open source version of the scalable, non-blocking web server and and tools that power [FriendFeed](./FriendFeed.html) (acquired by Facebook with this project released as open source).
-
-- [watson-framework](https://github.com/Bespohk/watson-framework) (3.5.4 Released 2019-10-07, initial release 2012-11-26) A component based WSGI web framework giving you the tools needed to build your web apps quickly and easily:
-
-  - Requires Python 3.3+.
-  - MVC based architecture
-  - Dependency injection
-  - Event driven
-
-- [webapp2](https://webapp2.readthedocs.io/en/latest/) (3.0.0b1 Released 2016-09-13) - a lightweight framework compatible with Google App Engine's webapp: it extends webapp to add better URI routing and exception handling, a full featured response object and a more flexible dispatching mechanism. Also offers sessions, localization, internationalization, domain and subdomain routing and secure cookies. Can be used outside of App Engine, independently of the App Engine SDK.
 
 - [WebCore](https://pypi.python.org/pypi/WebCore) (2.0.4 Released 2020-05-12) A full-stack, light-weight and efficient web development framework. Web applications as simple as a single file, or as structured as you want. Utilizes popular WSGI components, ORMs, etc. without locking you in, and offers a unique init.d-like middleware configuration.
 
@@ -150,11 +132,6 @@ These projects provide the base \"application server\", either running as its ow
   - 2.25.0
   - 2026-10-18
   - a production-ready, highly performant, extensible ASGI framework for building APIs. Uses standard Python type hints for request validation, serialization and OpenAPI documentation.
-* - [Hug](https://github.com/hugapi/hug)
-  - [hug](https://pypi.org/project/hug/)
-  - 2.6.1
-  - 2020-02-06
-  - Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. It\'s one of the first fully future looking frameworks: only supporting Python3+.
 * - [Pyramid](https://trypyramid.com/)
   - [pyramid](https://pypi.org/project/pyramid/)
   - 2.0.2
@@ -169,27 +146,11 @@ These projects provide the base \"application server\", either running as its ow
 
 ### 1.4. Other Non Full-Stack Frameworks 
 
-- [Albatross](Albatross) (1.42 Released 2011-04-27) a small and flexible Python toolkit for developing highly stateful Web applications; deploys to CGI, FastCGI, and [ModPython](../people/ModPython) servers.
-
-- [Aquarium](Aquarium) (2.3 Released 2007-01-01) offers convenient libraries, tight integration with Cheetah, adaptors for various Web environments; deploys to CGI, FastCGI, and [ModPython](../people/ModPython) servers.
-
-- [AppWsgi](https://github.com/gertcuykens/wsgi-design) - illustration of building your own ajax framework running on a mod_wsgi apache server
-
 - [Backendpy](https://github.com/savangco/backendpy) (0.2.8a1 Released 2023-12-26) - A Python web framework for building the backend of your project with asynchronous programming (ASGI application) and features such as middlewares, data handlers, hooks, etc.
-
-- [BlueBream](http://bluebream.zope.org/) (1.0 Released 2011-01-18) is a web framework best suited for medium to large projects split into many interchangeable and reusable components. Formerly known as Zope 3, and based on Zope Toolkit (ZTK).
-
-- [Bobo](https://pypi.python.org/pypi/bobo) (2.4.0 Released 2017-05-17) is a light-weight framework for creating WSGI web applications. Its goal is to be easy to use and remember. It addresses 2 problems: 1) mapping URLs to objects and 2) calling objects to generate HTTP responses. Bobo doesn\'t have a templating language, a database integration layer, or a number of other features that are better provided by WSGI middle-ware or application-specific libraries. Bobo builds on other frameworks, most notably WSGI and [WebOb](https://webob.readthedocs.io/en/stable/).
 
 - [circuits](http://circuitsframework.com/) (3.2.3 Released 2024-04-04) is a component based, event-driven light weight and high performance HTTP/WSGI framework. circuits has some similar features to [CherryPy](CherryPy) (see above), such as [CherryPy](CherryPy)\'s URL mapping. circuits applications are stand-alone applications with a high performance, multi-process web server with great concurrent scalability with full support for WSGI and deployment with other web servers.
 
 - [Clastic](https://github.com/mahmoud/clastic) (24.0.0 released 2024-04-24) is a functional web microframework that streamlines explicit development practices while eliminating global state. It\'s built on top of Werkzeug, so it\'s immediately familiar to Flask users, and WSGI, so it deploys the same as other Python web applications. It has a powerful and intuitive routing system, built-in development server, and metadata application. See [this PayPal Engineering post](https://www.paypal-engineering.com/2015/03/17/introducing-support/) for examples and screenshots.
-
-- [Divmod Nevow](https://pypi.python.org/pypi/Nevow) (0.14.5 Released 2019-12-15) a comprehensive library including a resource model encouraging the separation of application and presentation logic, a markup system with support for designer-friendly XHTML templates and pure-Python templates, and a robust AJAX-like API ([Divmod Athena](http://divmod.readthedocs.io/en/latest/products/nevow/athena/)) which supports the creation of highly dynamic Web pages in a structured manner.
-
-- [Growler](https://github.com/pyGrowler/Growler) (0.8.0 Released 2016-09-07) - A micro web-framework built atop asyncio coroutines and chained middleware, that provides an easy way to implement complex applications.
-
-- [Gunstar](http://github.com/allisson/gunstar/) (0.2.2 released 2013-09-06) is a microframework based on [WebOb](./WebOb.html) and Jinja2.
 
 - [Klein](https://github.com/twisted/klein) (23.5.0 released 2023-05-03) is a micro-framework for developing production-ready web services with Python. It is \'micro\' in that it has an incredibly small API similar to Bottle and Flask. It is not \'micro\' in that it depends on things outside the standard library. This is primarily because it is built on widely used and well tested components like Werkzeug and Twisted.
 
@@ -201,17 +162,9 @@ These projects provide the base \"application server\", either running as its ow
 
 - [Python Paste](http://pythonpaste.org/) (1.7.5.1 Released 2010-09-20) brings consistency to Python Web development and Web application installation, providing tools for both developers and system administrators. Also, Pylons (see above) is built on top of Paste.
 
-- [PyWebLib](http://www.stroeder.com/pylib/PyWebLib/) (1.3.13 Released 2017-01-18) - provides support for forms and sessions; used to implement web2ldap
-
 - [Quixote](http://quixote.ca/) (3.7 Released 2025-01-24) Allows developers to develop dynamic Web sites while using as much of their existing Python knowledge as possible
 
 - [Sanic](https://github.com/huge-success/sanic) (25.3 Released 2025-04-01) - A Flask-like Python 3.5+ web server that\'s written to go fast.
-
-- [Spinne](https://github.com/aTechs/Spinne/) (1.0.1 Released 2014-05-17) - A simple, easy and fast micro web framework for python 3.x.
-
-- [weblayer](https://pythonhosted.org/weblayer/) (0.4.3 Released 2011-02-03) - weblayer is a lightweight, componentised Python package for writing web applications.
-
-- [WSGIServlets](https://pypi.python.org/pypi/WSGIServlets) (1.0.1 Released 2011-11-09) - lightweight, object-oriented framework that doesn\'t get in your way. Intuitive class hierarchy makes coding WSGI applications, middleware or full-blown CMS and frameworks a simple task by providing developers a rich set of tools out-of-the-box. A link to a live tutorial (written with WSGIServlets) is available on the project\'s homepage. The tutorial is also included in the distribution along with a complete API reference manual.
 
 ### 1.5. Discontinued/Inactive Frameworks 
 
@@ -219,11 +172,25 @@ The following frameworks are either discontinued, in that their developers may h
 
 - [4Suite](../libraries/4Suite) (the server product seems to receive relatively infrequent updates and the site is often down)
 
+- [Albatross](Albatross) (1.42 Released 2011-04-27) a small and flexible Python toolkit for developing highly stateful Web applications; deploys to CGI, FastCGI, and [ModPython](../people/ModPython) servers.
+
+- [AppWsgi](https://github.com/gertcuykens/wsgi-design) - illustration of building your own ajax framework running on a mod_wsgi apache server
+
+- [Aquarium](Aquarium) (2.3 Released 2007-01-01) offers convenient libraries, tight integration with Cheetah, adaptors for various Web environments; deploys to CGI, FastCGI, and [ModPython](../people/ModPython) servers.
+
+- [BlueBream](http://bluebream.zope.org/) (1.0 Released 2011-01-18) is a web framework best suited for medium to large projects split into many interchangeable and reusable components. Formerly known as Zope 3, and based on Zope Toolkit (ZTK).
+
+- [Bobo](https://pypi.python.org/pypi/bobo) (2.4.0 Released 2017-05-17) is a light-weight framework for creating WSGI web applications. Its goal is to be easy to use and remember. It addresses 2 problems: 1) mapping URLs to objects and 2) calling objects to generate HTTP responses. Bobo doesn\'t have a templating language, a database integration layer, or a number of other features that are better provided by WSGI middle-ware or application-specific libraries. Bobo builds on other frameworks, most notably WSGI and [WebOb](https://webob.readthedocs.io/en/stable/).
+
 - [Bocadillo](https://bocadilloproject.github.io) (0.18.3 Released 2019-10-22) is the Python web framework filled with asynchronous salsa. This async-first framework ships with carefully chosen included batteries which help you build performant web apps and services with minimal setup. Bocadillo has core support for both HTTP and [WebSocket](./WebSocket.html) and is built on top of Starlette and Uvicorn. Python 3.6+ only. (Note: Bocadillo is now UNMAINTAINED. Users are recommended to migrate to a supported alternative, such as Starlette or FastAPI.)
 
 - [Crusader](http://wiki.python.org/moin/Crusader) is a powerful application server for Python based upon a scalable, extensible and easy-to-use general purpose server framework.
 
 - [Cymbeline](http://www.stackworks.net/view.php/cymbeline/index.html) (1.3.1 Released 2005-12-09) an application server framework, including functionality such as DB and arbitrary object pooling, Web servers, persistent object repository, and a text console. As of 2013-08-13, this is a dead link.
+
+- [Divmod Nevow](https://pypi.python.org/pypi/Nevow) (0.14.5 Released 2019-12-15) a comprehensive library including a resource model encouraging the separation of application and presentation logic, a markup system with support for designer-friendly XHTML templates and pure-Python templates, and a robust AJAX-like API ([Divmod Athena](http://divmod.readthedocs.io/en/latest/products/nevow/athena/)) which supports the creation of highly dynamic Web pages in a structured manner.
+
+- [Django-hotsauce](https://github.com/JackBortoneLab/django-hotsauce) (1.4 Released 2021-11-02) - Scalable and heterogeneous web toolkit sitting on top of Django and others. Django-hotsauce is a pragmatic fork of Django 1.x API to develop scalable and extensible WSGI applications in Python 3.
 
 - [Enamel](http://open.thusa.net/enamel/) - an abstraction layer over Twisted, Nevow, Formal and SQLAlchemy to converge their concepts under a single framework (*Link no longer works*)
 
@@ -235,17 +202,31 @@ The following frameworks are either discontinued, in that their developers may h
 
 - [Glashammer](https://pypi.python.org/pypi/Glashammer) (0.2.1 Released 2009-03-31) is a full stack Python web framework with an emphasis on simplicity, flexibility, and extensibility. It is built atop excellent components and reinvents zero wheels. WSGI, routing, templating, forms, data, plugins, config, events, SQLAlchemy, Storm, Couchdb, OpenID, [AppEngine](../people/AppEngine), Jquery, etc.
 
+- [Growler](https://github.com/pyGrowler/Growler) (0.8.0 Released 2016-09-07) - A micro web-framework built atop asyncio coroutines and chained middleware, that provides an easy way to implement complex applications.
+
+- [Gunstar](http://github.com/allisson/gunstar/) (0.2.2 released 2013-09-06) is a microframework based on [WebOb](./WebOb.html) and Jinja2.
+
+- [Hug](https://github.com/hugapi/hug) (2.6.1 Released 2020-02-06) - Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. It\'s one of the first fully future looking frameworks: only supporting Python3+.
+
 - [Karrigell](https://github.com/PierreQuentel/Karrigell) (3.1.1 Released 2010-09-02) is a flexible Python web framework, with a clear and intuitive syntax. It is independent from any database, ORM or templating engine, and lets the programmer choose between a variety of coding styles. A version for Python3.2+ (4.3.10 Released 2013-05-26) [is] was available at [http://code.google.com/p/karrigell/](http://code.google.com/p/karrigell/)
+
+- [Kiss.py](https://github.com/stanislavfeldman/kiss.py) (1.0.0 Released 2014-06-23) MVC web framework in Python with Gevent, Jinja2, Werkzeug.
 
 - [maki](../archive/maki) (developers no longer use the product)
 
 - [Porcupine](http://www.innoscript.org) (0.6 Released 2009-07-18) provides everything you need for building modern data-centric Web 2.0 applications, including the QuiX Javascript toolkit and the Porcupine Object Query Language (POQL). Requires Python 2.5 or later - not including 3.0 yet.
+
+- [Pylatte](https://pypi.python.org/pypi/Pylatte) (1.0 Released 2013-02-03) - Pylatte is Python3-based web framework. Pylatte is used pyl code to make web site. pyl code is compose to python and HTML. so pyl code seem like php code. easy to learn, easy to run.
+
+- [Pylons](https://github.com/Pylons/pylons) (1.0.3 Released 2018-01-12) - a lightweight Web framework emphasizing flexibility and rapid development. It combines the very best ideas from the worlds of Ruby, Python and Perl, providing a structured but extremely flexible Python Web framework. It was also one of the first projects to leverage the emerging WSGI standard, which allows extensive re-use and flexibility but only if you need it. Out of the box, Pylons aims to make Web development fast, flexible and easy. Pylons is built on top of Paste (see below). NOTE: Pylons the web framework is in maintenance-only status after merging with [Pyramid](https://trypyramid.com/) to form the [Pylons Project](https://pylonsproject.org) to develop web technologies using Python.
 
 - [Pyroxide](http://pyroxide.org/) is built atop Apache\'s mod_python. It uses the MVC (model-view-controller) pattern and other classic object oriented patterns throughout. It abstracts the mod_python layer presenting a very sensible object oriented framework so that the developer deals with HTTP Requests, HTTP Responses, Page Controllers, Views and domain model objects. It integrates very well with AJAX frameworks such as Prototype and Mochikit. It comes with an elegant ORM framework and runs with Zope Page Templates ([Simpletal](http://www.owlfish.com/software/simpleTAL/) project) out of the box. (site says: \"Please note that this project is dead\" and directs people to Django and/or Pylons)
 
 - [Python Server Pages](http://www.ciobriefings.com/psp/), or PSP (old Web site from 1999, dead link)
 
 - [Python Servlet Engine](http://nick.borko.org/pse/index.html) (3.0.4 Released 2006-02-17) PSE parses your templates into byte compiled \"servlets\" to produce Web pages that run fast. (site says: \"NOTE: The PSE Project is officially closed as of 3/28/2010\")
+
+- [PyWebLib](http://www.stroeder.com/pylib/PyWebLib/) (1.3.13 Released 2017-01-18) - provides support for forms and sessions; used to implement web2ldap
 
 - [QP](https://www.mems-exchange.org/software/qp/) (2.2 Released 2009-08-25) a package for defining and running multiple Web applications that are based on Durus for persistence, offering standard persistent Session and User classes, easy interactive database sessions, and QPY for safely assembling html. Packages require and run on Python \>= 2.4 and yes that includes Python 3.x with the same code base!
 
@@ -261,15 +242,34 @@ The following frameworks are either discontinued, in that their developers may h
 
 - [Spiked](http://spiked.sourceforge.net/) (0.1.3 Released 2010-01-23) - web development framework built on a top of Twisted and Cheetah.
 
+- [Spinne](https://github.com/aTechs/Spinne/) (1.0.1 Released 2014-05-17) - A simple, easy and fast micro web framework for python 3.x.
+
 - [Spyce](../archive/Spyce) (2.1.3 Released 2006-11-17)
+
+- [Tipfy](https://pypi.python.org/pypi/tipfy) (1.0b3 Released 2011-07-18) tipfy is a small but powerful framework made specifically for Google App Engine.
 
 - [Wasp](http://robinparmar.com/wasp.html) (2.00 Released 2007.07) - supports command-line, CGI and embedded web server modes, with templating, session mechanism and other modules emphasizing ease of use and familiar paradigms. (2010-03-15, website indicates that it is no longer active: \"I AM SORRY BUT WASP WILL NOT BE RETURNING. I simply have no time for this venture, seeing as how I am working towards my masters\...\"; 2013-08-13, dead link)
 
+- [watson-framework](https://github.com/Bespohk/watson-framework) (3.5.4 Released 2019-10-07, initial release 2012-11-26) A component based WSGI web framework giving you the tools needed to build your web apps quickly and easily:
+
+  - Requires Python 3.3+.
+  - MVC based architecture
+  - Dependency injection
+  - Event driven
+
+- [webapp2](https://webapp2.readthedocs.io/en/latest/) (3.0.0b1 Released 2016-09-13) - a lightweight framework compatible with Google App Engine's webapp: it extends webapp to add better URI routing and exception handling, a full featured response object and a more flexible dispatching mechanism. Also offers sessions, localization, internationalization, domain and subdomain routing and secure cookies. Can be used outside of App Engine, independently of the App Engine SDK.
+
 - [WebBot](http://www.webbot.ws/) (0.5.0 Released 2013-04-10) - A QT inspired web framework that includes a graphical interface builder, AJAX abstraction, and integration support for Google\'s [AppEngine](../people/AppEngine).
+
+- [weblayer](https://pythonhosted.org/weblayer/) (0.4.3 Released 2011-02-03) - weblayer is a lightweight, componentised Python package for writing web applications.
+
+- [Websauna](https://pypi.org/project/websauna/) (1.0a13 Released 2019-06-26) - A full stack Python framework for building consumer and business web applications. Websauna builds upon Pyramid, SQLAlchemy, and other mature open source components. Jupyter Notebook is directly integrated to Websauna. Analyzing website data and building interactive visualizations is within a reach of one click. Websauna needs Python 3.5.2 or newer.
 
 - [WebStack](../people/WebStack) (1.2.7 Released 2007-10-29) - very lightweight, requiring layers of extra technology (such as [XSLTools](https://pypi.python.org/pypi/XSLTools?) and others) to match full-stack frameworks in feature comparisons
 
 - [WHIFF](http://whiff.sourceforge.net/) (1.1 Released 2013-07-09) WHIFF is a collection of support services for WSGI/Python web applications which allows applications to be composed by \"dropping\" dynamic pages into container directories. It automatically includes support for advanced features such as AJAX, jQueryUI widgets, Flash based charts and more. Extensive documentation and tutorial essays.
+
+- [WSGIServlets](https://pypi.python.org/pypi/WSGIServlets) (1.0.1 Released 2011-11-09) - lightweight, object-oriented framework that doesn\'t get in your way. Intuitive class hierarchy makes coding WSGI applications, middleware or full-blown CMS and frameworks a simple task by providing developers a rich set of tools out-of-the-box. A link to a live tutorial (written with WSGIServlets) is available on the project\'s homepage. The tutorial is also included in the distribution along with a complete API reference manual.
 
 ### 1.6. Books and Articles 
 

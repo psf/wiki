@@ -246,6 +246,8 @@ There are also a number of \"In House Users Group\" within some, (mostly larger)
 
   - [Google Group](https://groups.google.com/g/pyandhra) [Facebook](https://www.facebook.com/pyandhra) [Twitter](https://twitter.com/pyandhra) [Github](https://github.com/PythonAndhra)
 
+- [Python Developer Group Satara (PDG Satara)](https://pythondevelopergroupsatara.vercel.app/) - Satara, Maharashtra, India
+
 ### Indonesia 
 
 - Python User Group in Indonesia
@@ -885,6 +887,14 @@ There are also a number of \"In House Users Group\" within some, (mostly larger)
 
 - Pyladies Ecuador. [Twitter](https://twitter.com/PyladiesEc/), [Facebook](https://www.facebook.com/pyladiesecq/)
 
+### El Salvador
+
+- [Python El Salvador](https://python.org.sv) - San Salvador
+
+  - [Meetup](https://www.meetup.com/python-el-salvador/)
+
+  - [Code of Conduct](https://python.org.sv/codigo-de-conducta/)
+ 
 ### Mexico 
 
 - [- PythonCabal](http://groups.google.com/group/pythoncabal) Python User Group in Guadalajara.
