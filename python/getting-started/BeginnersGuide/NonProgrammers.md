@@ -54,6 +54,8 @@ These sites give you instant feedback on programming problems that you can solve
 
 - [Computer Science Circles](http://cscircles.cemc.uwaterloo.ca/) has 30 lessons, 100 exercises, and a message system where you can ask for help. Teachers can use it with their students. It is also available in Dutch, French, German, and Lithuanian.
 
+- [Converzent Academy Python Practice](https://converzent.com/academy/python/practice/) - 24 beginner exercises in eight topics that run in the browser with instant checking. Free, no install and no account needed.
+
 - [DataCamp Python Tutorial](https://www.datacamp.com/courses/intro-to-python-for-data-science) Unlike most other Python tutorials, this 4 hour tutorial by [DataCamp](https://www.datacamp.com/) focuses on Python specifically for Data Science. It has 57 interactive exercises and 11 videos.
 
 - [Finxter](https://finxter.com) - How good are your Python skills? Test and Training with \>300 hand-picked Python puzzles.
