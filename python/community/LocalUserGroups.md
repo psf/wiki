@@ -246,6 +246,8 @@ There are also a number of \"In House Users Group\" within some, (mostly larger)
 
   - [Google Group](https://groups.google.com/g/pyandhra) [Facebook](https://www.facebook.com/pyandhra) [Twitter](https://twitter.com/pyandhra) [Github](https://github.com/PythonAndhra)
 
+- [Python Developer Group Satara (PDG Satara)](https://pythondevelopergroupsatara.vercel.app/) - Satara, Maharashtra, India
+
 ### Indonesia 
 
 - Python User Group in Indonesia
