@@ -91,6 +91,7 @@ These sites give you instant feedback on programming problems that you can solve
 - [Afternerd](https://www.afternerd.com/), by Karim Elghamrawy, is a Python tutorials blog that is geared towards Python beginners.
 
 - [Ask Python](https://askpython.com/) Absolute Beginners Python Tutorial.
+- [CosmoDex Python](https://www.cosmodex.in/learn/python) offers beginner Python lessons and short quizzes, free during public beta.
 
 - [Hands-on Python Tutorial](http://anh.cs.luc.edu/handsonPythonTutorial/) Beginners\' Python, graphics, and simple client/server introduction, with videos.
 
