@@ -9,6 +9,12 @@ Python became a serious scientific computing language thanks to NumPy, SciPy, an
 - [NumericAndScientific subpages](NumericAndScientific/index) -- pages on data formats, scientific libraries, and plotting tools
 - [PythonForArtificialIntelligence](PythonForArtificialIntelligence) -- collection of AI and machine learning libraries and frameworks for Python
 
+## Large Language Models and AI Applications
+
+- [LargeLanguageModels](LargeLanguageModels) -- Python libraries for calling, running, fine-tuning and evaluating large language models
+- [AIAgents](AIAgents) -- tool-calling agents, agent frameworks and the Model Context Protocol
+- [RetrievalAugmentedGeneration](RetrievalAugmentedGeneration) -- retrieval pipelines, embeddings, vector stores and RAG evaluation
+
 ## Recipes and Examples
 
 - [NumericAndScientificRecipes](NumericAndScientificRecipes) -- code recipes for numeric computing (sinc functions, interpolation, etc.)
@@ -23,6 +29,8 @@ Python became a serious scientific computing language thanks to NumPy, SciPy, an
 :hidden:
 :maxdepth: 1
 
+AIAgents
+LargeLanguageModels
 NumericAndScientific/index
 NumPy
 NumericAndScientific
@@ -30,5 +38,6 @@ NumericAndScientificRecipes
 NumericAndScientificRecipesInPython
 NumericBooks
 PythonForArtificialIntelligence
+RetrievalAugmentedGeneration
 ScientificProgrammingBooks
 ```
