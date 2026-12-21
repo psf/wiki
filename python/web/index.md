@@ -15,6 +15,7 @@ Python has been a web development language since the late 1990s, and the ecosyst
 ## Frameworks
 
 - [Django](Django) -- the full-stack framework with batteries included, ORM, admin panel, and strong opinions
+- [FastAPI](FastAPI) -- async framework for type-hinted APIs, built on Starlette and Pydantic
 - [Flask](Flask) -- Werkzeug-based microframework with Jinja2 templating
 - [Litestar](https://litestar.dev/) -- ASGI framework for building APIs, driven by type hints
 - [CherryPy](CherryPy) -- object-oriented framework with its own HTTP server
@@ -67,6 +68,7 @@ CherryPy
 Django
 DjangoMeetingNL
 Dojo-NL
+FastAPI
 Flask
 Plone
 PloneOrgMigration
