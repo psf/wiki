@@ -40,6 +40,8 @@ These sites give you instant feedback on programming problems that you can solve
 
 - [A beginner-friendly Python course with exercises](https://techbeamers.com/python-tutorial-step-by-step/) covering 100+ key topics, quizzes, and hands-on practice.
 
+- [Agent Games](https://agentgames.io/lessons) has free Python lessons and exercises that run in the browser, plus strategy games where students write a bot to play. No account is needed to start.
+
 - [CheckiO](http://www.checkio.org) is a gamified website containing programming tasks that can be solved in Python 3.
 
 - [Coddy](https://coddy.tech/landing/python) is a free interactive Python course for beginners: you write and run code in the browser in every lesson, with hints when you get stuck.
