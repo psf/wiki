@@ -16,8 +16,6 @@ ISBN: [1430226056](http://www.amazon.com/exec/obidos/ISBN=1430226056 "ISBN") Apr
 
 This book explains and shows how to apply Python scripting in practice. In this book, you will find several projects in the categories of network administration, web server administration, and monitoring and database management.
 
-More information: [http://www.sysadminpy.com](http://www.sysadminpy.com)
-
 ## Python for Unix and Linux System Administration 
 
 - Noah Gift, Jeremy Jones
