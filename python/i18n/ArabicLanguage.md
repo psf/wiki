@@ -30,13 +30,13 @@ Where these pages really need help:
 
 #### Arabic Community 
 
-[[Python Arabic Community](https://www.youtube.com/channel/UC9ocsRoOwj9tkAQNfUt8ZJg?sub_confirmation=1l)]
+[Python Arabic Community](https://www.youtube.com/channel/UC9ocsRoOwj9tkAQNfUt8ZJg)
 
 ## لغة بايثون 
 
 بايثون لغة برمجة عالية المستوى تجمع بين القوة والبساطة الكبيرة وهذا راجع لفلسفة بايثون التي تؤكد على الوضوح والمقروئية. تأتي بايثون مع مكتبة قياسية كبيرة لأغلب المهمات التي تحتاجها في يومك العادي.
 
-نشأت بايثون في [مركز CWI](./(d985d8b1d983d8b220)CWI.html) (مركز العلوم والحاسب الآلي) بأمستردام على يد [جويدو فان رُزوم](./(d8acd8a7d98ad8afd98820daa4d8a7d98620d8b1d988d8b3d985).html) في أواخر الثمانينات من القرن المنصرم، وكان أول إعلان عنها في عام 1991. تم كتابة نواة اللغة بلغة [C](./C.html). أطلق فان رُزوم اسم \"بايثون\" على لغته تعبيرًا عن إعجابه بفِرقَة مسرحية هزلية شهيرة من [بريطانيا](./(d8a7d984d985d985d984d983d8a920d8a7d984d985d8aad8add8afd8a9).html)، كانت تطلق على نفسها اسم [مونتي بايثون](./(d985d988d986d8aad98a20d8a8d8a7d98ad8abd988d986).html) .
+نشأت بايثون في مركز CWI (مركز العلوم والحاسب الآلي) بأمستردام على يد جويدو فان رُزوم في أواخر الثمانينات من القرن المنصرم، وكان أول إعلان عنها في عام 1991. تم كتابة نواة اللغة بلغة C. أطلق فان رُزوم اسم \"بايثون\" على لغته تعبيرًا عن إعجابه بفِرقَة مسرحية هزلية شهيرة من بريطانيا، كانت تطلق على نفسها اسم مونتي بايثون.
 
 تدعم بايثون عدة أساليب برمجية كليًا وجزئيًا فهي تدعم استخدام البرمجة كائنية المنحى والبرمجة الوظيفية أيضًا ودعم جزئى لل Functional Programming
 
@@ -64,7 +64,7 @@ Where these pages really need help:
 
 ### كلغة مدمجة 
 
-لقد أدمجت بايثون بنجاح كلغة برمجة في العديد من التطبيقات والحزمات. وهي تستخدم بكثرة في تطبيقات التصميم ثلاثي الأبعاد مثل [مايا](./(d985d8a7d98ad8a728d8aad8b7d8a8d98ad98229).html) Maya ، [سوفت اميدج إكس إس آي](./(d8b3d988d981d8aa20d8a7d985d98ad8afd8ac20d8a5d983d8b320d8a5d8b320d8a2d98a).html) Softimage\|XSI ، وبالطبع بليندر Blender.
+لقد أدمجت بايثون بنجاح كلغة برمجة في العديد من التطبيقات والحزمات. وهي تستخدم بكثرة في تطبيقات التصميم ثلاثي الأبعاد مثل مايا Maya ، سوفت اميدج إكس إس آي Softimage\|XSI ، وبالطبع بليندر Blender.
 
 ### قواعد البيانات 
 
@@ -76,38 +76,48 @@ Where these pages really need help:
 
 ## الصيغة النحوية 
 
-صممت بايثون لتكون لغة ذات مقروئية عالية ؛ فهي تستخدم كلمات [إنجليزية](./(d984d8bad8a920d8a5d986d8acd984d98ad8b2d98ad8a9).html) شائعة الاستخدام على حين تستخدم اللغات الأخرى علامات الترقيم.
+صممت بايثون لتكون لغة ذات مقروئية عالية ؛ فهي تستخدم كلمات إنجليزية شائعة الاستخدام على حين تستخدم اللغات الأخرى علامات الترقيم.
 
 ## مصادر عربية 
 
-تستخدم بايثون الإزاحات و[المسافات البيضاء](./(d8a7d984d985d8b3d8a7d981d8a7d8aa20d8a7d984d8a8d98ad8b6d8a7d8a1).html) عوضاً عن الأقواس أو الأقواس المعقوفة وما إلى ذلك لتحديد حجم الجملة البرمجية.
+تستخدم بايثون الإزاحات والمسافات البيضاء عوضاً عن الأقواس أو الأقواس المعقوفة وما إلى ذلك لتحديد حجم الجملة البرمجية.
 
 ### تعرف على لغة بايثون (فيديو) 
 
-[[كل شيء عن لغة بايثون في فيديو واحد](https://youtu.be/Drjvm8p013o)]
+- [كل شيء عن لغة بايثون في فيديو واحد](https://youtu.be/Drjvm8p013o)
+- [Mastering Python: تعلم بايثون، قائمة دروس من Elzero Web School](https://www.youtube.com/playlist?list=PLDoPjvoNmBAyE_gei5d18qkfIe-Z8mocs)
 
 ### مجتمع بايثون العربي (رسمي) 
 
 #### Python Arabic Community 
 
-[[قناة مجتمع بايثون العربي](https://www.youtube.com/channel/UC9ocsRoOwj9tkAQNfUt8ZJg?sub_confirmation=1l)]
+[قناة مجتمع بايثون العربي](https://www.youtube.com/channel/UC9ocsRoOwj9tkAQNfUt8ZJg)
 
 ### كتب ومقالات 
 
-[كتاب خطوة على طريق البايثون مترجم للعربية](http://itwadi.com/byteofpython_arabi)
+- [كتاب خطوة على طريق بايثون](https://itwadi.com/byteofpython_arabi)، ترجمة A Byte of Python
+- [كتاب فكر بايثون](https://archive.org/details/kelany_hotmail_201605) لألن داوني، مترجم
+- [كتاب البرمجة بلغة بايثون](https://academy.hsoub.com/files/15-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%A8%D9%84%D8%BA%D8%A9-%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86/)، ترجمة How to Code in Python، برخصة CC BY-NC-SA 4.0
+- [بايثون في موسوعة حسوب](https://wiki.hsoub.com/Python)، مرجع بالعربية للغة ولمكتبتها القياسية
+- [دروس بايثون في موقع هرمش](https://harmash.com/tutorials/python/overview)
+- [تعلم بايثون في س دقيقة](https://learnxinyminutes.com/ar/python/)، جولة سريعة في اللغة على هيئة شيفرة مشروحة
+- [LearnPython.org بالعربية](https://www.learnpython.org/ar/)، دروس تكتب فيها الشيفرة وتشغلها داخل المتصفح
+- [البحث بالعربي في Django](https://arabybot.com/guides/arabic-search-django)، شرح للعثور على الكلمة مهما اختلفت كتابتها (أ/ا، ة/ه، ى/ي، التشكيل)
 
-كتاب فكر بايثون لألن داوني، مترجم [https://archive.org/details/kelany_hotmail_201605](https://archive.org/details/kelany_hotmail_201605)
+### برامج وحزم ومكتبات 
 
-### برامج و حزم ومكتبات 
+للتعامل مع النص العربي في بايثون:
+
+- [arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper) و[python-bidi](https://github.com/MeirKriheli/python-bidi): وصل الحروف وترتيبها من اليمين إلى اليسار في البرامج التي لا تدعم العربية، مثل بعض مكتبات الرسم والصور
+- [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools): أدوات لمعالجة اللغة العربية من جامعة نيويورك أبوظبي، منها التحليل الصرفي وتمييز اللهجات واستخراج أسماء الأعلام
+- [Farasapy](https://github.com/MagedSaeed/farasapy): واجهة بايثون لأدوات فراسة، للتقطيع والتشكيل وتحديد أقسام الكلام
+- [Hijridate](https://github.com/dralshehri/hijridate): التحويل بين التاريخ الهجري والميلادي وفق تقويم أم القرى
+- [Mishkal](https://github.com/linuxscout/mishkal): تشكيل النص العربي
+- [num2words](https://github.com/savoirfairelinux/num2words): كتابة الأعداد بالحروف، والعربية من لغاته
+- [PyArabic](https://github.com/linuxscout/pyarabic): دوال أساسية للحروف والكلمات العربية، مثل حذف التشكيل وتوحيد الهمزات
+- [Qalsadi](https://github.com/linuxscout/qalsadi): محلل صرفي للعربية
+- [Tashaphyne](https://github.com/linuxscout/tashaphyne): استخراج جذع الكلمة العربية وجذرها
 
 ### منتديات متخصصة 
 
 [Python Programming in Arabic(facebook page)](https://www.facebook.com/ArabicPython/)
-
-### مدونات 
-
-[CategoryLanguage](CategoryLanguage) [CategoryUnicode](CategoryUnicode)
-
-------------------------------------------------------------------------
-
-[CategoryLanguage](CategoryLanguage)
