@@ -152,6 +152,8 @@ These projects provide the base \"application server\", either running as its ow
 
 - [Clastic](https://github.com/mahmoud/clastic) (24.0.0 released 2024-04-24) is a functional web microframework that streamlines explicit development practices while eliminating global state. It\'s built on top of Werkzeug, so it\'s immediately familiar to Flask users, and WSGI, so it deploys the same as other Python web applications. It has a powerful and intuitive routing system, built-in development server, and metadata application. See [this PayPal Engineering post](https://www.paypal-engineering.com/2015/03/17/introducing-support/) for examples and screenshots.
 
+- [Gatelet](https://gatelet.github.io/) (0.8.0 Released 2026-12-28) - A small ASGI web framework with no dependencies outside the standard library. It checks URL values against type hints and includes Swagger API docs, login, WebSockets and SQLite. Early version, for learning, prototypes and internal tools. Requires Python 3.9+.
+
 - [Klein](https://github.com/twisted/klein) (23.5.0 released 2023-05-03) is a micro-framework for developing production-ready web services with Python. It is \'micro\' in that it has an incredibly small API similar to Bottle and Flask. It is not \'micro\' in that it depends on things outside the standard library. This is primarily because it is built on widely used and well tested components like Werkzeug and Twisted.
 
 - [Lona](https://lona-web.org/) (1.16.2 released 2024-03-25) is a web application framework, designed to write responsive web apps in full Python. Lona handles the server- and client side, and provides a simple, pythonic API to write self contained views, without any Javascript.
