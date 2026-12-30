@@ -14,6 +14,7 @@ This page was migrated from the old MoinMoin-based wiki. Information may be outd
 | [Aidan.net](http://www.aidan.net/) | Linux | 1.5.2, 2.2.2 | Mailman | Developer-aimed hosting in Austin, TX | 2003-02 |
 | [Anchor - Australia](http://www.anchor.net.au) | Linux | 1.5.2/2.2.2 | CGI, MySQL, [PostGresql](./PostGresql.html), Python Modules | Linux webhosting in Sydney, Australia | 2003-10 |
 | [Apex Internet Solutions](http://www.apex-internet.com) | [RedHat](../people/RedHat) Linux | 1.5.2/2.2.2 | Mailman | Mailman hosting for a low monthly cost. Never any setup fees. [Click here for more details.](http://www.apex-internet.com/maillist_manager.html) | 2003-07 |
+| [ArabyHost](https://arabyhost.com/en/hosting/python/) | Linux (CloudLinux) / cPanel | 3.9, 3.10, 3.11, 3.12 | Django, Flask and other WSGI apps through Passenger, pip in a virtualenv for each app, SSH, Git, cron, MySQL | Shared hosting for Egypt and the Arab world, support in Arabic and English. Python comes with the AI/Developer plans. | 2026-12 |
 | [BareMetal Web Hosting](http://www.baremetal.com/) | Linux 2.4 / [RedHat](../people/RedHat) | 1.5 |  | In business since 1995. Excellent customer service. | 2003-02 |
 | [UK Dedicated Hosting](http://www.bodhost.co.uk/dedicated-hosting.shtml) | Bodhost.co.uk Linux | 2.4 | python, php, cgi, apache, Mailman, MYSQL | Managed dedicated server with exclusive features,cheap price and quality 24/7 customer support | 2006-11 |
 | [Bright-Byte.com](http://www.bright-byte.com) | Linux | 2.2.2 | Web hosting for those who need personal interaction with their hosting provider. Free script installation. | Reseller Hosting Available | 2006-05 |
@@ -55,7 +56,6 @@ This page was migrated from the old MoinMoin-based wiki. Information may be outd
 | [HostFab](http://www.hostfab.ru/) | Debian Sarge | 2.3/2.4 | Mysql, CGI , SVN | Located in Russia | 2006-04 |
 | [Blumenthals of Olean & Bradford](http://www.hosting.blumenthals.com) | Linux (CentOS)/cPanel | 2.2 | CGI, Python, MySQL, mailman | Business class hosting | 2005-11 |
 | [Web Hosting Metro](http://www.hostingmetro.com/) | Redhat | 2.2 | Python, PostgreSQL, MySQL, Mailman | Hosting as low as \$6.36/month | 2004-03 |
-| [HostMDS](http://www.hostmds.net) | CentOS Linux/cPanel | Latest | Web Hosting (Python, PHP, JSP, CGI, MySQL, Perl) | 24/7 Service (phone, e-mail, live chat). Fast Servers | 2008-11 |
 | [HostMonster](http://www.hostmonster.com) | Linux | 2.3.5 | Apache, Python2.3.5, SSH access, full cPanel web-based admin, 64-bit SMP servers. | Similar pricing and most of the features and generous specs of [DreamHost](./DreamHost.html), except that Hostmonster\'s servers are uptime-protected by redundancy and UPSs. This gets around a lot of the outage problems that many folk have suffered with [DreamHost](./DreamHost.html) (as noted on the numerous \'dreamhost sucks\' sites out there) | 2005-05 |
 | [Hostway](http://www.hostway.com) | Red Hat Linux 6.2 and 7.2 | 2.1.3 | Python | Good tech support, but they seem to run an old Apache (1.3.19). | 2002-11 |
 | [ICDSoft](https://www.icdsoft.com/) | Debian GNU/Linux | 2.7, 3.7 | Python-enabled hosting with PHP 8, MySQL 5.7, Node.js, MongoDB, and Django. All accounts come with a Control Panel, email services, and SSH access. | Our support team is available 24/7, and is the best in the industry. Free site migrations, reseller and affiliate programs, VPS and shared hosting plans. | 2022-04 |
@@ -66,27 +66,18 @@ This page was migrated from the old MoinMoin-based wiki. Information may be outd
 | [Iniquinet.com](http://www.iniquinet.com) | Linux (Debian/RedHat), Solaris | 2.2.2 | Zope | Flexible web hosting services and dedicated servers/colocation. | 2003-02 |
 | [Interactive Online](http://www.interactiveonline.com/) | CentOS Linux | Latest | LAMP, Python, cPanel, Ruby, FFMPEG | [Python Hosting](http://python-hosting.org/) & [Ruby Hosting](http://ruby-hosting.net/) Service Provider. Shared & Reseller cPanel Hosting starting at \$3.95/month. Hosting since 1997. | 2011-07 |
 | [viaVerio](http://www.iserver.com/) | BSD |  |  | Can install packages; not sure what\'s available by default | 2002-05 |
-| [J.C. Hosting](http://www.jc-hosting.com/) | Linux Apache Tomcat Perl PHP Python Ruby MySQL | 2.2.2 | cgi | Definite possibility to add packages | 2003-08 |
-| [HostingMidwest.com](http://www.joeyt.HostingMidwest.com) | Linux ([RedHat](../people/RedHat) 8.0) | 2.2.2 | Mailman | affordable web hosting packages available with Mailmain and CGI implementation from any directory. | 2003-07 |
 | [JPBerlin \-- Mailbox and Political Provider (German)](http://www.jpberlin.de) | Linux (SuSE, Apache, Postfix) | 2.2.2 | Mailman | Specialized in organizing infrastructure for political organizations and networks. Uncommercial project since 1989. | 2003-02 |
 | [JVM Host](http://www.jvmhost.com/) | Linux | Latest | Jython, Django, any Python frameworks, mod_python, GIT, SVN, cPanel | [JVM Host](http://www.jvmhost.com/) specializes in Java hosting - private Java on shared server and Java on managed/unmananged VPS. We are [UptimeSafe](./UptimeSafe.html) certified host with friendly support. Although we are Java oriented Pyhton, Perl, PHP are fully supported so you can use all of them. | 2014-01 |
 | [KingHost](http://www.kinghost.com.br/) | [RedHat](../people/RedHat) Linux | 2.3.x | mod_python, Python, postGreSQL, perl, php, ftp, mysql | Brazilian web hosting | 2012-04 |
 | [Krellen.com](http://www.krellen.com/) | Red Hat Linux V7.3 | Python 1.5.2 |  | \$14.95 for 1Gb HDD and 10Gb monthly transfer | 2003-08 |
-| [Lane Street Labs](http://www.LaneStLabs.com) | FreeBSD | 2.1.3, 2.2.2 | Zope (shared and dedicated), PIL | Specialize in Zope hosting. | 2002-12 |
-| [Lightning Hosts](http://www.lightninghosts.net/) |  |  |  |  | 2005-06 |
-| [Linsignia](http://www.linsignia.com) | Linux | 2.2 | CGI, Python, MySQL, SHH, PHP, Perl | High availability, and great personal service | 2004-07 |
 | [LinuxPL.Com](http://www.linuxpl.com/) | Debian | 2.4.4 | mod_python, PostgreSQL, ssh access | Cheap hosting, access to mod_python available on request | 2007-04 |
-| [Hospedagem de Sites](http://www.locadata.com.br/) | Linux | 2.4.x | mod_python, postgreSQL, mySQL, Firebird, perl, PHP | Brazilian Prices. From USD 7.00 | 2007-09 |
 | [Lunarpages](http://www.lunarpages.com/) | Red Hat Linux 3.2.3-49 | 2.2.3 | Python-CGI, Perl, PHP, FTP, MySQL | Good service, intro pkgs start at US\$7.95/mo | 2005-08 |
 | **[MEMSET Dedicated Hosting](http://www.memset.com/)** | Debian, CentOS, etc | Any | VPS, full root access, cPanel/WHM, mod_python, mySQL, perl, PHP | Voted UK\'s Best Web Host 2006 | 2007-06 |
 | [Milesweb.com](http://www.milesweb.com/) | Linux (centOS) / cPanel | Latest | Python-CGI, Perl, PHP, FTP, MySQL | [Web Hosting India](http://www.milesweb.com/web-hosting.php),[Reseller hosting](http://www.milesweb.com/reseller-hosting.php), [VPS Hosting](http://www.milesweb.com/vps-hosting.php) with 24x7 premium support and guaranteed uptime | 2012-03 |
 | [modwest.com](http://www.modwest.com/) | Linux? |  | PIL | Responsive to requests for new packages; seem PHP-focused though | 2002-05 |
 | [MyBes.com](http://www.mybes.com/) | Linux | 2.2 | Mailman | Worldwide low cost hosting provider | 2003-09 |
 | [Neat Hosting](http://www.neathosting.net/) | Linux Apache PHP Perl Python MySQL | 1.5 & 2.2 | cgi (with [SuExec](./SuExec.html)) | Packages can be installed upon request | 2003-07 |
-| [Neolo Hospedagem de Sites](http://www.neolo.com.br/) | Linux | 2.4.x | mod_python, postgreSQL, mySQL, Firebird, perl, PHP | Brazilian Web Hosting with Python. From USD 5.00 | 2008-06 |
-| [NET1 hosting](http://www.net1.lt/) | Redhat ES Linux | 2.3 | Python, PHP, Perl, MySQL, Mailman, CGI, cronjobs, Plesk | Reseller hosting for Lithuanian market | 2004-03 |
 | [NetRegistry.com](http://www.netregistry.com.au/web-hosting/) | Linux (Debian) | Python 2.1.3 2.2.1 | Zope | Serving primarily an Australian Python and Zope Hosting client base | 2003-03 |
-| [Network Lynx](http://www.network-lynx.net/) | FreeBSD, Apache | Python 2.1.3 & 2.2.1 | Mailman |  | 2002-02 |
 | [Nexus Technologies](http://www.nexus.net.pk/) | Redhat 7.1, 7.2, 7.3 | Python 2.1.3 & 2.2.1 | Mailman |  | 2002-02 |
 | [nk.ca](http://www.nk.ca/) | BSDI BSD/OS 4.3.1, Apache 1.3.27 | 2.2.2 |  | Up-to-date modules. | 2003-01 |
 | [NLE Internet](http://www.nleinternet.net) | Linux Mandrake, Apache | 2.2.2 | Mailman |  | 2003-02 |
@@ -100,7 +91,6 @@ This page was migrated from the old MoinMoin-based wiki. Information may be outd
 | [Pogoapp](http://www.pogoapp.com/) | PaaS | Any | Python, Django, PostgreSQL, MySQL, Redis, SSH, Git | Pogoapp is a unified toolchain and architecture for running modern web apps and their supporting ecosystem. | 2013-09-13 |
 | [Power-Netz](http://www.power-netz.de) | Linux-2.6, Apache | 1.6, 2.1, 2.4 | [MailMan](./MailMan.html), Python-Hosting, [SpamAssassin](./SpamAssassin.html), Ruby | easy 1-premium hosting: klick installmanager for Typo3, Joomla!, [WordPress](./WordPress.html), osCommerce etc. | 2006-05 |
 | [proserver1.at](http://www.proserver1.at/) | Debian GNU/Linux | 2.3/2.4 | Mailman, mod_python/apache2 | Located in Austria/Europe, shared and dedicated list-hosting | 2006-06 |
-| [Pythonicity](http://www.pythonicity.co.uk) | Linux | 2.5++ | Zope, Plone, Django, WSGI, ssh, RAID 1, no overselling, daily backup to remote disk | We are a Python centric web host based in the UK. | 2009-07 |
 | [Quadra Hosting Australia](http://www.quadrahosting.com.au) | FreeBSD | 2.3 | cgi/suExec, MySQL, PostgreSQL, Python Modules | Provides web hosting service for Australia | 2003-08 |
 | [RedeHost](http://www.redehost.com.br) | CentOS Linux | 2.6.6 | Django, [RedHat](../people/RedHat) Enterprise 5.5 64 bits, Apache 2.2 | Brazilian web hosting | 2013-02 |
 | \[[http://www.renai-soft.com/](http://www.renai-soft.com/) \] | Redhat Linux 7.3 | 1.5/2.1/2.2/2.3 | Mailman,cgi,mod_python,Cheetah,pso,pycurl,mysql | Commercial | 2004-01 |
@@ -111,7 +101,6 @@ This page was migrated from the old MoinMoin-based wiki. Information may be outd
 | [Server Web Hosting](http://www.Servers.Co.In) | Linux | 2.4.3 | Python,Linux,Window, PHP, Cgi,Perl,MySQL, cPanel, SSH, Perl, Ruby, Site Builder, Auto Installer | Servers is the world\'s leader in reliable and affordable dedicated server and VPS hosting solutions. | 2010-12-16 |
 | [Site5.com](http://www.site5.com) | Fedora Core r1 | 2.4.3 | CGI, FastCGI, Python, MySQL, shell | 55 Gb webspace, unlimited domains for \$5/mo. You can use MySQLdb binaries for Red Hat. | 2005-10 |
 | [Stalig](http://www.stalig.com/) | Linux Debian | 2.1.3 | Mailman | Promotion of culture in Brittany | 2003-12 |
-| [Storm-NET Heilbronn](http://www.storm-isp.net/) | FreeBSD | 2.4/2.3.4 | Mailman, CGI, Python-CGI, Perl, PHP, FTP, MySQL, [MoinMoin](MoinMoin), StormCM, phPay, APeShop, SVN | German Webhoster | 2005-05 |
 | [STUDIOSERVER - Hospedagem de Sites](http://www.studioserver.com.br) | [RedHat](../people/RedHat) Linux | 2.4.3 | Python, CGI, Perl, cPanel, MySQL, PGSQL | Webhosting company acting on the brazilian market. Low prices. | 2007-11 |
 | [Synergy Connect](http://www.synergyconnect.com) | Linux ([RedHat](../people/RedHat)) | Python 2.2.2 | MySQL, PHP, Private CGI-Bin, Tomcat | Low cost Python hosting available from just \$4.95 / month. 24 /7 Technical Support | 2003-06 |
 | [TeHospedo.com.br](http://www.tehospedo.com.br/) | [RedHat](../people/RedHat) Linux | 2.3.x | Mailman, mod_python, Python, postGreSQL, shell accounts, perl, php, ftp, mysql | Brazilian web hosting | 2005-05 |
@@ -134,7 +123,6 @@ This page was migrated from the old MoinMoin-based wiki. Information may be outd
 | [WestHost](http://www.westhost.com) | Linux | 2.2.2 | Python(no mod_python and no C compiler), CGI, PHP, MySQL + what you install yourself (it\'s Virtual Private Server) | Good control panel, semi-root SSH access. | 2005-03 |
 | [Weycrest](http://www.weycrest.co.uk) | Linux (Centos) | 2.2.3 | Plesk, Mailman, Python, MySQL, PHP, CGI, VPS | [Cheap Web Hosting](http://www.weycrest.co.uk/web-hosting.php) [Reseller Hosting](http://www.weycrest.co.uk/resell.php) London UK Based | 2005-11 |
 | [WikiWikiWeb.de](http://www.wikiwikiweb.de/) | GNU/Linux | Python 2.4 | [MoinMoin](MoinMoin) Wiki | German Wiki hosting | 2003-05 |
-| [Xelhosting](http://www.xelhosting.com/) | Linux | 2.4.x | standalone, Modpython, Twisted, Django, Turbogears, Cherrypy, Stackless \... [community_wiki](http://myxen.net/) root shell access | from 4 GB HDD, 128M mem, 50GB Bandwidth \$15.99/mo | 2006-02 |
 | [Xennos](http://www.xennos.com/) | Linux/cPanel | 2.2 | CGI, Python, MySQL, mailman | Very cheap hosting plans, from \$1 per month. | 2004-09 |
 | [Your-Site](http://www.your-site.com/) | SunOS + Zeus Web Server | Python 2.2.2 | FastCGI |  | 2003-03 |
 
